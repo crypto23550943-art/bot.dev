@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Bot Development | Automation Solutions</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+    body { color: #e5e5e5; line-height: 1.6; }
+    a { color: #e10600; text-decoration: none; }
+
+    #bg-video {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      min-width: 100%;
+      min-height: 100%;
+      z-index: -2;
+      object-fit: cover;
+      object-position: center;
+    }
+    .video-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: -1;
+    }
+
+    @media (max-width: 768px) {
+      #bg-video { object-position: center top; }
+      .video-overlay { background: rgba(0, 0, 0, 0.86); }
+      header { padding: 44px 16px; backdrop-filter: none; }
+      header h1 { font-size: 32px; }
+      header p { font-size: 16px; }
+      .container { padding: 44px 16px; }
+      .section-title { font-size: 26px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #bg-video { display: none; }
+      body { background: #0b0b0b; }
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 60px 20px;
+      text-align: center;
+      border-bottom: 2px solid #e10600;
+      backdrop-filter: blur(10px);
+    }
+    header h1 { font-size: 42px; color: #ffffff; margin-bottom: 15px; }
+    header p { font-size: 18px; color: #cfcfcf; max-width: 800px; margin: auto; }
+
+    .container { max-width: 1100px; margin: auto; padding: 60px 20px; }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #ffffff;
+      border-left: 5px solid #e10600;
+      padding-left: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #121212;
+      border: 1px solid #1f1f1f;
+      padding: 25px;
+      border-radius: 8px;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); border-color: #e10600; }
+    .card h3 { color: #ffffff; margin-bottom: 10px; }
+    .card p { color: #c9c9c9; font-size: 15px; }
+
+    .highlight {
+      background: #0f0f0f;
+      border: 1px solid #e10600;
+      padding: 40px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .highlight h2 { color: #ffffff; margin-bottom: 15px; }
+    .highlight p { color: #d0d0d0; margin-bottom: 25px; }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      border: 2px solid #e10600;
+      color: #ffffff;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: background 0.3s, color 0.3s;
+    }
+    .btn:hover { background: #e10600; color: #000000; }
+
+    footer {
+      background: #000000;
+      padding: 30px 20px;
+      text-align: center;
+      border-top: 1px solid #1f1f1f;
+    }
+    footer p { color: #8f8f8f; font-size: 14px; }
+  </style>
+</head>
+<body>
+
+<video autoplay muted loop playsinline id="bg-video">
+  <source src="atomic.mp4" type="video/mp4">
+  Your browser does not support HTML5 video.
+</video>
+<div class="video-overlay"></div>
+
+<header>
+  <h1>Custom Bot Development & Automation</h1>
+  <p>Professional Telegram bot development, automation systems, and infrastructure solutions with full admin control and market‑ready reliability.</p>
+</header>
+
+<section class="container">
+  <h2 class="section-title">What We Offer</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Fully Custom Bot Development</h3>
+      <p>Enterprise‑grade Telegram bots built from scratch, optimized for speed, scalability, and long‑term market usage.</p>
+    </div>
+    <div class="card">
+      <h3>Automation Setup</h3>
+      <p>Smart automation systems that reduce manual work, increase efficiency, and scale your Telegram operations safely.</p>
+    </div>
+    <div class="card">
+      <h3>Complete Admin Panel Access</h3>
+      <p>Powerful admin dashboards with full control over users, logs, analytics, payments, and system behavior.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Our Expertise & Market Experience</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Telegram Growth Tools</h3>
+      <p>
+        • Member scraper<br>
+        • Member adder<br>
+        • Auto invite bots<br>
+        • Auto posting bots<br>
+        • Channel analytics
+      </p>
+    </div>
+    <div class="card">
+      <h3>Telethon & Session Tools</h3>
+      <p>
+        • Session Generator<br>
+        • TData Converter<br>
+        • Account Login System<br>
+        • Session Checker<br>
+        • Auto Re‑Login Bots
+      </p>
+    </div>
+    <div class="card">
+      <h3>Account Receiver Systems</h3>
+      <p>
+        • Phone & OTP receive<br>
+        • Account auto login<br>
+        • Secure session storage<br>
+        • Proxy based login<br>
+        • Bulk account handling
+      </p>
+    </div>
+    <div class="card">
+      <h3>Telegram Bot Development</h3>
+      <p>
+        • Custom Telegram bots<br>
+        • Multi-language bots<br>
+        • Chinese market bots<br>
+        • Payment integration<br>
+        • Admin control panels
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Our Market‑Ready Solutions</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Telegram Receiver Bot</h3>
+      <p>Robust receiver systems for phone, OTP, and account delivery with automation, validation, and fraud protection.</p>
+    </div>
+    <div class="card">
+      <h3>Telegram Account Selling Bots</h3>
+      <p>High‑performance selling bots inspired by TG Lion API and Spider TG API with automated workflows.</p>
+    </div>
+    <div class="card">
+      <h3>Marketing & Referral Automation</h3>
+      <p>Growth‑focused automation for referrals, campaigns, tracking, and real user engagement.</p>
+    </div>
+    <div class="card">
+      <h3>Channel Automation Tools</h3>
+      <p>Advanced tools for auto join, views, reactions, posting, and scalable channel management.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2 class="section-title">Additional Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Telegram Ready‑Made Accounts</h3>
+      <p>Pre‑verified Telegram accounts from multiple countries, Session+json / TData.</p>
+    </div>
+    <div class="card">
+      <h3>Multiple Location RDP / VPS</h3>
+      <p>Reliable RDP and VPS solutions across global locations to support heavy automation workloads.</p>
+    </div>
+    <div class="card">
+      <h3>Proxy Solutions</h3>
+      <p>High‑quality private and shared proxies from trusted providers for secure and stable operations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="highlight">
+    <h2>Start Your Project Today</h2>
+    <p>Get professional bot development at competitive pricing with guaranteed quality and support.</p>
+    <a href="https://t.me/Bebzzzzzz" class="btn" target="_blank" rel="noopener noreferrer">Contact Us via DM</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Custom Bot Development. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
